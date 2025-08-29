@@ -1,4 +1,3 @@
-# bajaj-finserv-health-java-assignment
 
 This repository contains the solution for the Bajaj Finserv Health Java assignment. The application is built using Spring Boot and performs the following tasks:
 
@@ -14,4 +13,4 @@ This repository contains the solution for the Bajaj Finserv Health Java assignme
 
 ## JAR File Download
 
-You can download the compiled JAR file from the [Releases](https://github.com/HarshadNagade/bajaj-finserv-health-java-assignment) page.
+You can download the compiled JAR file from the [Releases](https://github.com/anjasi212/Bajaj-FinServ-health) page.
